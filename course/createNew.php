@@ -19,22 +19,26 @@
 <body>
     <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
         <!-- Navbar Brand-->
-        <a class="navbar-brand ps-3" href="index.html">Course Dashboard </a>
+        <a class="navbar-brand ps-3" href="index.html">Add New Course</a>
         <!-- Sidebar Toggle-->
-        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i class="fas fa-bars"></i></button>
+        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i
+                class="fas fa-bars"></i></button>
         <!-- Navbar Search-->
         <form class="d-none d-md-inline-block form-inline ms-auto me-0 me-md-3 my-2 my-md-0">
             <div class="input-group">
-                <input class="form-control" type="text" placeholder="Search for..." aria-label="Search for..." aria-describedby="btnNavbarSearch" />
-                <button class="btn btn-primary" id="btnNavbarSearch" type="button"><i class="fas fa-search"></i></button>
+                <input class="form-control" type="text" placeholder="Search for..." aria-label="Search for..."
+                    aria-describedby="btnNavbarSearch" />
+                <button class="btn btn-primary" id="btnNavbarSearch" type="button"><i
+                        class="fas fa-search"></i></button>
             </div>
         </form>
         <!-- Navbar-->
         <ul class="navbar-nav ms-auto ms-md-0 me-3 me-lg-4">
             <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
+                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
                 <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                   
+
                     <li>
                         <hr class="dropdown-divider" />
                     </li>
@@ -45,37 +49,38 @@
     </nav>
     <div id="layoutSidenav">
         <div id="layoutSidenav_nav">
-            <nav class="sb-sidenav accordion sb-sidenav-dark bg-dark shadow-lg" id="sidenavAccordion" style="background-color: #1a1d20 !important;">
+            <nav class="sb-sidenav accordion sb-sidenav-dark bg-dark shadow-lg" id="sidenavAccordion"
+                style="background-color: #1a1d20 !important;">
                 <div class="sb-sidenav-menu">
                     <div class="nav px-3">
-                        
+
 
                         <a class="nav-link py-3 rounded-3 mb-1 transition-all active-link" href="../index.php">
                             <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
                             <span class="fw-medium">Dashboard</span>
                         </a>
 
-                        
+
 
                         <a class="nav-link collapsed py-3 rounded-3 mb-1 transition-all" href="#"
-                            data-bs-toggle="collapse" data-bs-target="#collapseLayouts"
-                            aria-expanded="false" aria-controls="collapseLayouts">
+                            data-bs-toggle="collapse" data-bs-target="#collapseLayouts" aria-expanded="false"
+                            aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-table"></i></div>
                             <span class="fw-medium">Tables</span>
-                            
+
                         </a>
 
-                        
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../students/student.php">
-                                    <i class="fas fa-user-graduate me-2 small"></i> Students
-                                </a>
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../teacher/teacher.php">
-                                    <i class="fas fa-chalkboard-teacher me-2 small"></i> Teacher
-                                </a>
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="./course/course.php">
-                                    <i class="fas fa-book me-2 small"></i> Course
-                                </a>
-                           
+
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../students/student.php">
+                            <i class="fas fa-user-graduate me-2 small"></i> Students
+                        </a>
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../teacher/teacher.php">
+                            <i class="fas fa-chalkboard-teacher me-2 small"></i> Teacher
+                        </a>
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="./course/course.php">
+                            <i class="fas fa-book me-2 small"></i> Course
+                        </a>
+
                     </div>
                 </div>
 
@@ -99,30 +104,36 @@
                     </div>
                 </div>
                 <div class="card-body">
-                    <form method="POST" action="./createAction.php" class="border p-3 rounded-3 border-primary" enctype="multipart/form-data">
+                    <form method="POST" action="./createAction.php" class="border p-3 rounded-3 border-primary"
+                        enctype="multipart/form-data">
                         <div class=" row">
                             <div class="col ">
                                 <div class="mb-3 col-md-12">
                                     <label for="title" class="form-label">course_name</label>
-                                    <input type="text" name="course_name" class="form-control" id="course_name" placeholder="Input course_name">
+                                    <input type="text" name="course_name" class="form-control" id="course_name"
+                                        placeholder="Input course_name">
                                 </div>
 
                                 <div class="mb-3 col-md-12">
                                     <label for="title" class="form-label">course_price</label>
-                                    <input type="text" name="course_price" class="form-control" id="course_price" placeholder="Input course_price">
+                                    <input type="text" name="course_price" class="form-control" id="course_price"
+                                        placeholder="Input course_price">
                                 </div>
                                 <div class="mb-3 col-md-12">
                                     <label for="slidePhoto" class="form-label"> Photo</label>
-                                    <input type="file" accept="image/*" name="photo" class="form-control" id="photo" onchange="previewImage(event)">
+                                    <input type="file" accept="image/*" name="photo" class="form-control" id="photo"
+                                        onchange="previewImage(event)">
                                 </div>
                                 <div class="mb-3 col-md-6">
-                                    <button name="btn_save" type="submit" class="btn btn-primary mb-3 mt-3">Create New</button>
+                                    <button name="btn_save" type="submit" class="btn btn-primary mb-3 mt-3">Create
+                                        New</button>
                                 </div>
                             </div>
                             <div class="col mt-4">
                                 <!--img pre -->
                                 <div class="col-12 d-flex align-items-center justify-content-center">
-                                    <img class="border border-secondary" id="imagePreview" style="width: 300px; height: 300px; object-fit: cover;" src="" alt="">
+                                    <img class="border border-secondary" id="imagePreview"
+                                        style="width: 300px; height: 300px; object-fit: cover;" src="" alt="">
                                 </div>
                             </div>
                         </div>
@@ -133,18 +144,20 @@
 
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
     <script src="../js/scripts.js"></script>
 
     <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>-->
     <!--<script src="js/scripts.js"></script>-->
-    <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js"
+        crossorigin="anonymous"></script>
     <script src="../js/datatables-simple-demo.js"></script>
     <script>
         // Function to preview the image
         function previewImage(event) {
             var reader = new FileReader();
-            reader.onload = function() {
+            reader.onload = function () {
                 var image = document.getElementById('imagePreview');
                 image.style.display = 'block'; // Show image when loaded
                 image.src = reader.result; // Set image source to the file's content

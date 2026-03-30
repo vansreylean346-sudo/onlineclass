@@ -21,20 +21,24 @@
         <!-- Navbar Brand-->
         <a class="navbar-brand ps-3" href="index.html">Course Dashboard</a>
         <!-- Sidebar Toggle-->
-        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i class="fas fa-bars"></i></button>
+        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i
+                class="fas fa-bars"></i></button>
         <!-- Navbar Search-->
         <form class="d-none d-md-inline-block form-inline ms-auto me-0 me-md-3 my-2 my-md-0">
             <div class="input-group">
-                <input class="form-control" type="text" placeholder="Search for..." aria-label="Search for..." aria-describedby="btnNavbarSearch" />
-                <button class="btn btn-primary" id="btnNavbarSearch" type="button"><i class="fas fa-search"></i></button>
+                <input class="form-control" type="text" placeholder="Search for..." aria-label="Search for..."
+                    aria-describedby="btnNavbarSearch" />
+                <button class="btn btn-primary" id="btnNavbarSearch" type="button"><i
+                        class="fas fa-search"></i></button>
             </div>
         </form>
         <!-- Navbar-->
         <ul class="navbar-nav ms-auto ms-md-0 me-3 me-lg-4">
             <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
+                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
                 <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                    
+
                     <li>
                         <hr class="dropdown-divider" />
                     </li>
@@ -45,10 +49,11 @@
     </nav>
     <div id="layoutSidenav">
         <div id="layoutSidenav_nav">
-            <nav class="sb-sidenav accordion sb-sidenav-dark bg-dark shadow-lg" id="sidenavAccordion" style="background-color: #1a1d20 !important;">
+            <nav class="sb-sidenav accordion sb-sidenav-dark bg-dark shadow-lg" id="sidenavAccordion"
+                style="background-color: #1a1d20 !important;">
                 <div class="sb-sidenav-menu">
                     <div class="nav px-3">
-                       
+
 
                         <a class="nav-link py-3 rounded-3 mb-1 transition-all active-link" href="../index.php">
                             <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
@@ -58,24 +63,24 @@
 
 
                         <a class="nav-link collapsed py-3 rounded-3 mb-1 transition-all" href="#"
-                            data-bs-toggle="collapse" data-bs-target="#collapseLayouts"
-                            aria-expanded="false" aria-controls="collapseLayouts">
+                            data-bs-toggle="collapse" data-bs-target="#collapseLayouts" aria-expanded="false"
+                            aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-table"></i></div>
                             <span class="fw-medium">Tables</span>
-                            
+
                         </a>
 
-                        
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../students/student.php">
-                                    <i class="fas fa-user-graduate me-2 small"></i> Students
-                                </a>
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../teacher/teacher.php">
-                                    <i class="fas fa-chalkboard-teacher me-2 small"></i> Teacher
-                                </a>
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="./course/course.php">
-                                    <i class="fas fa-book me-2 small"></i> Course
-                                </a>
-                            
+
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../students/student.php">
+                            <i class="fas fa-user-graduate me-2 small"></i> Students
+                        </a>
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../teacher/teacher.php">
+                            <i class="fas fa-chalkboard-teacher me-2 small"></i> Teacher
+                        </a>
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="./course/course.php">
+                            <i class="fas fa-book me-2 small"></i> Course
+                        </a>
+
                     </div>
                 </div>
 
@@ -125,33 +130,36 @@
                                         if ($result && $result->num_rows > 0) {
                                             while ($row = $result->fetch_assoc()) {
                                                 $photoPath = !empty($row['photo']) ? $row['photo'] : '../assets/img/course-placeholder.png';
-                                        ?>
+                                                ?>
                                                 <tr>
                                                     <td class="ps-4 fw-bold text-muted">#<?php echo $row['id'] ?></td>
                                                     <td>
-                                                        <img src="<?php echo $photoPath ?>"
-                                                            alt="Course"
-                                                            width="60"
-                                                            height="60"
+                                                        <img src="<?php echo $photoPath ?>" alt="Course" width="60" height="60"
                                                             class="rounded shadow-sm object-fit-cover border">
                                                     </td>
                                                     <td>
-                                                        <div class="fw-bold text-dark fs-6"><?php echo htmlspecialchars($row['course_name']) ?></div>
+                                                        <div class="fw-bold text-dark fs-6">
+                                                            <?php echo htmlspecialchars($row['course_name']) ?></div>
                                                     </td>
                                                     <td>
-                                                        <span class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 fs-6">
+                                                        <span
+                                                            class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 fs-6">
                                                             $<?php echo number_format($row['course_price'], 2) ?>
                                                         </span>
                                                     </td>
                                                     <td class="text-center">
 
-                                                        <a href="./view_course.php?id=<?php echo $row['id']; ?>" class="btn btn-primary">View</a>
-                                                        <a href="./edit.php?id=<?php echo $row['id']; ?>" class="btn btn-success">Edit</a>
-                                                        <a href='./delete.php?id=<?php echo $row['id'] ?> ' onclick="return confirm('Are you sure you want to delete this record?');" class="btn btn-danger">Delete</a>
+                                                        <a href="./view_course.php?id=<?php echo $row['id']; ?>"
+                                                            class="btn btn-primary">View</a>
+                                                        <a href="./edit.php?id=<?php echo $row['id']; ?>"
+                                                            class="btn btn-success">Edit</a>
+                                                        <a href='./delete.php?id=<?php echo $row['id'] ?> '
+                                                            onclick="return confirm('Are you sure you want to delete this record?');"
+                                                            class="btn btn-danger">Delete</a>
 
                                                     </td>
                                                 </tr>
-                                        <?php
+                                                <?php
                                             }
                                         } else {
                                             echo "<tr><td colspan='5' class='text-center py-5 text-muted'>No courses available.</td></tr>";
@@ -169,12 +177,14 @@
 
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
     <script src="../js/scripts.js"></script>
 
     <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>-->
     <!--<script src="js/scripts.js"></script>-->
-    <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js"
+        crossorigin="anonymous"></script>
     <script src="../js/datatables-simple-demo.js"></script>
 </body>
 

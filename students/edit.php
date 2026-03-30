@@ -19,7 +19,7 @@
 <body>
     <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
         <!-- Navbar Brand-->
-        <a class="navbar-brand ps-3" href="index.html">Start Bootstrap</a>
+        <a class="navbar-brand ps-3" href="index.html"> Edit Student Profile</a>
         <!-- Sidebar Toggle-->
         <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i
                 class="fas fa-bars"></i></button>
@@ -38,12 +38,10 @@
                 <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown"
                     aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
                 <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#!">Settings</a></li>
-                    <li><a class="dropdown-item" href="#!">Activity Log</a></li>
                     <li>
                         <hr class="dropdown-divider" />
                     </li>
-                    <li><a class="dropdown-item" href="#!">Logout</a></li>
+                    <li><a class="dropdown-item" href="../index.php">Logout</a></li>
                 </ul>
             </li>
         </ul>
@@ -54,20 +52,14 @@
                 style="background-color: #1a1d20 !important;">
                 <div class="sb-sidenav-menu">
                     <div class="nav px-3">
-                        <div class="sb-sidenav-menu-heading text-uppercase small fw-bold text-muted mt-4 mb-2"
-                            style="font-size: 11px; letter-spacing: 1px;">
-                            Main Core
-                        </div>
+
 
                         <a class="nav-link py-3 rounded-3 mb-1 transition-all active-link" href="../index.php">
                             <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
                             <span class="fw-medium">Dashboard</span>
                         </a>
 
-                        <div class="sb-sidenav-menu-heading text-uppercase small fw-bold text-muted mt-3 mb-2"
-                            style="font-size: 11px; letter-spacing: 1px;">
-                            Data Management
-                        </div>
+
 
                         <a class="nav-link collapsed py-3 rounded-3 mb-1 transition-all" href="#"
                             data-bs-toggle="collapse" data-bs-target="#collapseLayouts" aria-expanded="false"
@@ -96,10 +88,6 @@
                     </div>
                 </div>
 
-                <div class="sb-sidenav-footer bg-transparent border-top border-secondary border-opacity-25 py-3 px-4">
-                    <div class="small text-muted">Logged in as:</div>
-                    <div class="fw-bold text-white-50">Admin User</div>
-                </div>
             </nav>
         </div>
         <div id="layoutSidenav_content">
@@ -113,7 +101,8 @@
                             </h1>
                             <nav aria-label="breadcrumb">
                                 <ol class="breadcrumb mb-0 ps-3">
-                                    <li class="breadcrumb-item"><a href="./teacher.php" class="text-decoration-none text-muted">Student</a></li>
+                                    <li class="breadcrumb-item"><a href="./teacher.php"
+                                            class="text-decoration-none text-muted">Student</a></li>
                                     <li class="breadcrumb-item active" aria-current="page">Update Profile</li>
                                 </ol>
                             </nav>
@@ -164,11 +153,15 @@
                                         }
                                         ?>
                                         <form method="POST" action="./editAction.php" enctype="multipart/form-data">
-                                            <input type="hidden" name="id" value="<?= htmlspecialchars($student['id'] ?? '') ?>">
+                                            <input type="hidden" name="id"
+                                                value="<?= htmlspecialchars($student['id'] ?? '') ?>">
                                             <div class="row g-3">
                                                 <div class="col-md-6">
-                                                    <label for="student_name" class="form-label fw-semibold">Student Name</label>
-                                                    <input type="text" name="student_name" class="form-control" id="student_name" value="<?= htmlspecialchars($student['student_name'] ?? '') ?>">
+                                                    <label for="student_name" class="form-label fw-semibold">Student
+                                                        Name</label>
+                                                    <input type="text" name="student_name" class="form-control"
+                                                        id="student_name"
+                                                        value="<?= htmlspecialchars($student['student_name'] ?? '') ?>">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
@@ -183,14 +176,15 @@
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Phone</label>
-                                                    <input type="text" name="phone" class="form-control" value="<?= htmlspecialchars($student['phone'] ?? '') ?>">
+                                                    <input type="text" name="phone" class="form-control"
+                                                        value="<?= htmlspecialchars($student['phone'] ?? '') ?>">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Course Name</label>
                                                     <select name="course" class="form-select">
                                                         <option disabled>Select course</option>
-                                                        <?php foreach ($courses as $course) : ?>
+                                                        <?php foreach ($courses as $course): ?>
                                                             <option value="<?= $course['id'] ?>" <?= ($student['course'] ?? '') == $course['id'] ? 'selected' : '' ?>>
                                                                 <?= htmlspecialchars($course['course_name']); ?>
                                                             </option>
@@ -200,69 +194,87 @@
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Start Date</label>
-                                                    <input type="datetime-local" name="start_date" class="form-control" value="<?= htmlspecialchars($student['start_date'] ?? '') ?>">
+                                                    <input type="datetime-local" name="start_date" class="form-control"
+                                                        value="<?= htmlspecialchars($student['start_date'] ?? '') ?>">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">End Date</label>
-                                                    <input type="datetime-local" name="end_date" class="form-control" value="<?= htmlspecialchars($student['end_date'] ?? '') ?>">
+                                                    <input type="datetime-local" name="end_date" class="form-control"
+                                                        value="<?= htmlspecialchars($student['end_date'] ?? '') ?>">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Total</label>
-                                                    <input type="number" id="total" name="total" class="form-control" value="<?= htmlspecialchars($student['total'] ?? '') ?>">
+                                                    <input type="number" id="total" name="total" class="form-control"
+                                                        value="<?= htmlspecialchars($student['total'] ?? '') ?>">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Discount</label>
-                                                    <input type="number" id="discount" name="discount" class="form-control" value="<?= htmlspecialchars($student['discount'] ?? '') ?>">
+                                                    <input type="number" id="discount" name="discount"
+                                                        class="form-control"
+                                                        value="<?= htmlspecialchars($student['discount'] ?? '') ?>">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Paid</label>
-                                                    <input type="number" id="paid" name="paid" class="form-control" value="<?= htmlspecialchars($student['paid'] ?? '') ?>">
+                                                    <input type="number" id="paid" name="paid" class="form-control"
+                                                        value="<?= htmlspecialchars($student['paid'] ?? '') ?>">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Indebted</label>
-                                                    <input type="number" id="indebted" name="indebted" class="form-control" value="<?= htmlspecialchars($student['indebted'] ?? '') ?>">
+                                                    <input type="number" id="indebted" name="indebted"
+                                                        class="form-control"
+                                                        value="<?= htmlspecialchars($student['indebted'] ?? '') ?>">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Address</label>
-                                                    <textarea name="address" class="form-control" rows="3"><?= htmlspecialchars($student['address'] ?? '') ?></textarea>
+                                                    <textarea name="address" class="form-control"
+                                                        rows="3"><?= htmlspecialchars($student['address'] ?? '') ?></textarea>
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Remark</label>
-                                                    <textarea name="remark" class="form-control" rows="3"><?= htmlspecialchars($student['remark'] ?? '') ?></textarea>
+                                                    <textarea name="remark" class="form-control"
+                                                        rows="3"><?= htmlspecialchars($student['remark'] ?? '') ?></textarea>
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Photo Card Student</label><br>
-                                                    <?php if (!empty($student['photo_card_student'])) : ?>
-                                                        <img id="previewCard" src="<?= $student['photo_card_student'] ?>" width="200" class="mb-2">
-                                                    <?php else : ?>
-                                                        <img id="previewCard" width="200" class="mb-2" style="display:none;">
+                                                    <?php if (!empty($student['photo_card_student'])): ?>
+                                                        <img id="previewCard" src="<?= $student['photo_card_student'] ?>"
+                                                            width="200" class="mb-2">
+                                                    <?php else: ?>
+                                                        <img id="previewCard" width="200" class="mb-2"
+                                                            style="display:none;">
                                                     <?php endif; ?>
-                                                    <input type="file" accept="image/*" name="photo_card_student" id="photoCardInput" class="form-control">
+                                                    <input type="file" accept="image/*" name="photo_card_student"
+                                                        id="photoCardInput" class="form-control">
                                                 </div>
 
                                                 <div class="mb-3 col-md-6">
                                                     <label class="form-label">Photo</label><br>
-                                                    <?php if (!empty($student['photo'])) : ?>
-                                                        <img id="previewPhoto" src="<?= $student['photo'] ?>" width="200" class="mb-2">
-                                                    <?php else : ?>
-                                                        <img id="previewPhoto" width="200" class="mb-2" style="display:none;">
+                                                    <?php if (!empty($student['photo'])): ?>
+                                                        <img id="previewPhoto" src="<?= $student['photo'] ?>" width="200"
+                                                            class="mb-2">
+                                                    <?php else: ?>
+                                                        <img id="previewPhoto" width="200" class="mb-2"
+                                                            style="display:none;">
                                                     <?php endif; ?>
-                                                    <input type="file" accept="image/*" name="photo" id="photoInput" class="form-control">
+                                                    <input type="file" accept="image/*" name="photo" id="photoInput"
+                                                        class="form-control">
                                                 </div>
 
                                                 <hr class="my-4">
 
                                                 <div class="d-flex justify-content-end gap-2">
-                                                    <a href="./student.php" class="btn btn-outline-secondary px-4">Cancel</a>
-                                                    <button name="btn_update" type="submit" class="btn btn-primary px-4 shadow-sm">
+                                                    <a href="./student.php"
+                                                        class="btn btn-outline-secondary px-4">Cancel</a>
+                                                    <button name="btn_update" type="submit"
+                                                        class="btn btn-primary px-4 shadow-sm">
                                                         <i class="fas fa-save me-1"></i> Update Student
                                                     </button>
                                                 </div>
@@ -290,14 +302,14 @@
     <script src="../js/datatables-simple-demo.js"></script>
     <script>
         // Preview Photo Card Student
-        document.getElementById("photoCardInput").addEventListener("change", function(event) {
+        document.getElementById("photoCardInput").addEventListener("change", function (event) {
             let img = document.getElementById("previewCard");
             img.style.display = "block";
             img.src = URL.createObjectURL(event.target.files[0]);
         });
 
         // Preview Photo
-        document.getElementById("photoInput").addEventListener("change", function(event) {
+        document.getElementById("photoInput").addEventListener("change", function (event) {
             let img = document.getElementById("previewPhoto");
             img.style.display = "block";
             img.src = URL.createObjectURL(event.target.files[0]);

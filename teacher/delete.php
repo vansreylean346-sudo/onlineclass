@@ -13,7 +13,7 @@ if (!isset($_GET['teacher_id'])) {
 //       alert('Are you sure want to delete?')
 // </script>
 // ";
-$id  = $_GET['teacher_id'];
+$id = $_GET['teacher_id'];
 
 $delete = "DELETE FROM `tbl_teachers` WHERE teacher_id = ?";
 $delete_stm = $db->prepare($delete);

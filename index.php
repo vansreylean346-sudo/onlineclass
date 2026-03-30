@@ -74,7 +74,7 @@ $name = $_SESSION['name'];   // or use $_SESSION['username'] if you prefer
                             style="font-size: 11px; letter-spacing: 1px;">
                             Data Management
                         </div> -->
-                        
+
 
                         <a class="nav-link collapsed py-3 rounded-3 mb-1 transition-all" href="#"
                             data-bs-toggle="collapse" data-bs-target="#collapseLayouts" aria-expanded="false"
@@ -107,7 +107,7 @@ $name = $_SESSION['name'];   // or use $_SESSION['username'] if you prefer
                     <div class="small text-muted">Logged in as:</div>
                     <div class="fw-bold text-white-50"><?= htmlspecialchars($name) ?></div>
                 </div>
-                
+
             </nav>
         </div>
         <div id="layoutSidenav_content">

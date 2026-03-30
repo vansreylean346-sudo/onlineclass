@@ -19,59 +19,62 @@
 <body>
     <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
         <!-- Navbar Brand-->
-        <a class="navbar-brand ps-3" href="index.html">Teacher Dashboard</a>
+        <a class="navbar-brand ps-3" href="index.html"> Edit Teacher Profile</a>
         <!-- Sidebar Toggle-->
-        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i class="fas fa-bars"></i></button>
+        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i
+                class="fas fa-bars"></i></button>
         <!-- Navbar Search-->
         <form class="d-none d-md-inline-block form-inline ms-auto me-0 me-md-3 my-2 my-md-0">
             <div class="input-group">
-                <input class="form-control" type="text" placeholder="Search for..." aria-label="Search for..." aria-describedby="btnNavbarSearch" />
-                <button class="btn btn-primary" id="btnNavbarSearch" type="button"><i class="fas fa-search"></i></button>
+                <input class="form-control" type="text" placeholder="Search for..." aria-label="Search for..."
+                    aria-describedby="btnNavbarSearch" />
+                <button class="btn btn-primary" id="btnNavbarSearch" type="button"><i
+                        class="fas fa-search"></i></button>
             </div>
         </form>
         <!-- Navbar-->
         <ul class="navbar-nav ms-auto ms-md-0 me-3 me-lg-4">
             <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
+                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
                 <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                    <li><a class="dropdown-item" href="#!">Settings</a></li>
-                    <li><a class="dropdown-item" href="#!">Activity Log</a></li>
+
                     <li>
                         <hr class="dropdown-divider" />
                     </li>
-                    <li><a class="dropdown-item" href="#!">Logout</a></li>
+                    <li><a class="dropdown-item" href="../index.php">Logout</a></li>
                 </ul>
             </li>
         </ul>
     </nav>
     <div id="layoutSidenav">
         <div id="layoutSidenav_nav">
-            <nav class="sb-sidenav accordion sb-sidenav-dark bg-dark shadow-lg" id="sidenavAccordion" style="background-color: #1a1d20 !important;">
+            <nav class="sb-sidenav accordion sb-sidenav-dark bg-dark shadow-lg" id="sidenavAccordion"
+                style="background-color: #1a1d20 !important;">
                 <div class="sb-sidenav-menu">
                     <div class="nav px-3">
-                        <div class="sb-sidenav-menu-heading text-uppercase small fw-bold text-muted mt-4 mb-2" style="font-size: 11px; letter-spacing: 1px;">
-                            Main Core
-                        </div>
+
 
                         <a class="nav-link py-3 rounded-3 mb-1 transition-all active-link" href="../index.php">
                             <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
                             <span class="fw-medium">Dashboard</span>
                         </a>
 
-                        <div class="sb-sidenav-menu-heading text-uppercase small fw-bold text-muted mt-3 mb-2" style="font-size: 11px; letter-spacing: 1px;">
-                            Data Management
-                        </div>
+
 
                         <a class="nav-link collapsed py-3 rounded-3 mb-1 transition-all" href="#"
-                            data-bs-toggle="collapse" data-bs-target="#collapseLayouts"
-                            aria-expanded="false" aria-controls="collapseLayouts">
+                            data-bs-toggle="collapse" data-bs-target="#collapseLayouts" aria-expanded="false"
+                            aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-table"></i></div>
                             <span class="fw-medium">Tables</span>
-                            <div class="sb-sidenav-collapse-arrow ms-auto"><i class="fas fa-chevron-down small"></i></div>
+                            <div class="sb-sidenav-collapse-arrow ms-auto"><i class="fas fa-chevron-down small"></i>
+                            </div>
                         </a>
 
-                        <div class="collapse" id="collapseLayouts" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
-                            <nav class="sb-sidenav-menu-nested nav ms-4 border-start border-secondary border-opacity-25 ps-3">
+                        <div class="collapse" id="collapseLayouts" aria-labelledby="headingOne"
+                            data-bs-parent="#sidenavAccordion">
+                            <nav
+                                class="sb-sidenav-menu-nested nav ms-4 border-start border-secondary border-opacity-25 ps-3">
                                 <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../students/student.php">
                                     <i class="fas fa-user-graduate me-2 small"></i> Students
                                 </a>
@@ -86,10 +89,7 @@
                     </div>
                 </div>
 
-                <div class="sb-sidenav-footer bg-transparent border-top border-secondary border-opacity-25 py-3 px-4">
-                    <div class="small text-muted">Logged in as:</div>
-                    <div class="fw-bold text-white-50">Admin User</div>
-                </div>
+
             </nav>
         </div>
         <div id="layoutSidenav_content">
@@ -98,12 +98,13 @@
                     <div class="d-flex justify-content-between align-items-center mt-4">
                         <div>
                             <h1 class="text-primary fw-bold mb-0 border-start border-primary border-5 ps-3">
-                            <i class="fas fa-user-edit me-2"></i>   
-                            Edit Teacher Profile
+                                <i class="fas fa-user-edit me-2"></i>
+                                Edit Teacher Profile
                             </h1>
                             <nav aria-label="breadcrumb">
                                 <ol class="breadcrumb mb-0 ps-3">
-                                    <li class="breadcrumb-item"><a href="./teacher.php" class="text-decoration-none text-muted">Teachers</a></li>
+                                    <li class="breadcrumb-item"><a href="./teacher.php"
+                                            class="text-decoration-none text-muted">Teachers</a></li>
                                     <li class="breadcrumb-item active" aria-current="page">Update Profile</li>
                                 </ol>
                             </nav>
@@ -143,8 +144,10 @@
                             }
                         }
                         ?>
-                        <form method="POST" action="./editNewAction.php" class="shadow-sm bg-white p-4 rounded-3 border" enctype="multipart/form-data">
-                            <input type="hidden" name="teacher_id" value="<?= htmlspecialchars($teacher['teacher_id']); ?>">
+                        <form method="POST" action="./editNewAction.php" class="shadow-sm bg-white p-4 rounded-3 border"
+                            enctype="multipart/form-data">
+                            <input type="hidden" name="teacher_id"
+                                value="<?= htmlspecialchars($teacher['teacher_id']); ?>">
 
                             <div class="row">
                                 <div class="col-md-8">
@@ -152,8 +155,11 @@
                                         <div class="mb-3 col-md-6">
                                             <label class="form-label fw-semibold">Teacher Name</label>
                                             <div class="input-group">
-                                                <span class="input-group-text bg-light"><i class="fas fa-user text-muted"></i></span>
-                                                <input type="text" name="teacher_name" class="form-control" placeholder="Enter Full Name" value="<?= htmlspecialchars($teacher['teacher_name']); ?>" required>
+                                                <span class="input-group-text bg-light"><i
+                                                        class="fas fa-user text-muted"></i></span>
+                                                <input type="text" name="teacher_name" class="form-control"
+                                                    placeholder="Enter Full Name"
+                                                    value="<?= htmlspecialchars($teacher['teacher_name']); ?>" required>
                                             </div>
                                         </div>
 
@@ -161,7 +167,8 @@
                                             <label class="form-label fw-semibold">Gender</label>
                                             <select name="gender" class="form-select">
                                                 <option value="" disabled>Select gender</option>
-                                                <option value="Male" <?= $teacher['gender'] == 'Male' ? 'selected' : '' ?>>Male</option>
+                                                <option value="Male" <?= $teacher['gender'] == 'Male' ? 'selected' : '' ?>>
+                                                    Male</option>
                                                 <option value="Female" <?= $teacher['gender'] == 'Female' ? 'selected' : '' ?>>Female</option>
                                                 <option value="Other" <?= $teacher['gender'] == 'Other' ? 'selected' : '' ?>>Other</option>
                                             </select>
@@ -170,8 +177,10 @@
                                         <div class="mb-3 col-md-6">
                                             <label class="form-label fw-semibold">Phone Number</label>
                                             <div class="input-group">
-                                                <span class="input-group-text bg-light"><i class="fas fa-phone text-muted"></i></span>
-                                                <input type="text" name="phone" class="form-control" value="<?= htmlspecialchars($teacher['phone']); ?>">
+                                                <span class="input-group-text bg-light"><i
+                                                        class="fas fa-phone text-muted"></i></span>
+                                                <input type="text" name="phone" class="form-control"
+                                                    value="<?= htmlspecialchars($teacher['phone']); ?>">
                                             </div>
                                         </div>
 
@@ -179,7 +188,7 @@
                                             <label class="form-label fw-semibold">Assigned Course</label>
                                             <select name="course_id" class="form-select">
                                                 <option value="" disabled>Select course</option>
-                                                <?php foreach ($courses as $course) : ?>
+                                                <?php foreach ($courses as $course): ?>
                                                     <option value="<?= $course['id'] ?>" <?= isset($teacher['course_id']) && $teacher['course_id'] == $course['id'] ? 'selected' : '' ?>>
                                                         <?= htmlspecialchars($course['course_name']) ?>
                                                     </option>
@@ -189,17 +198,20 @@
 
                                         <div class="mb-3 col-md-6">
                                             <label class="form-label fw-semibold">Contract Start</label>
-                                            <input type="datetime-local" name="start_date" class="form-control" value="<?= date('Y-m-d\TH:i', strtotime($teacher['start_date'])) ?>">
+                                            <input type="datetime-local" name="start_date" class="form-control"
+                                                value="<?= date('Y-m-d\TH:i', strtotime($teacher['start_date'])) ?>">
                                         </div>
 
                                         <div class="mb-3 col-md-6">
                                             <label class="form-label fw-semibold">Contract End</label>
-                                            <input type="datetime-local" name="end_date" class="form-control" value="<?= date('Y-m-d\TH:i', strtotime($teacher['end_date'])) ?>">
+                                            <input type="datetime-local" name="end_date" class="form-control"
+                                                value="<?= date('Y-m-d\TH:i', strtotime($teacher['end_date'])) ?>">
                                         </div>
 
                                         <div class="mb-3 col-12">
                                             <label class="form-label fw-semibold">Home Address</label>
-                                            <textarea name="address" class="form-control" rows="2"><?= htmlspecialchars($teacher['address']); ?></textarea>
+                                            <textarea name="address" class="form-control"
+                                                rows="2"><?= htmlspecialchars($teacher['address']); ?></textarea>
                                         </div>
                                     </div>
                                 </div>
@@ -218,7 +230,8 @@
                                             <label for="photoInput" class="btn btn-outline-secondary btn-sm">
                                                 <i class="fas fa-camera me-1"></i> Change Photo
                                             </label>
-                                            <input id="photoInput" type="file" accept="image/*" name="photo" class="d-none" onchange="previewImage(event)">
+                                            <input id="photoInput" type="file" accept="image/*" name="photo"
+                                                class="d-none" onchange="previewImage(event)">
                                             <p class="text-muted small mt-2">Allowed: JPG, PNG (Max 2MB)</p>
                                         </div>
                                     </div>
@@ -252,12 +265,14 @@
 
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
     <script src="../js/scripts.js"></script>
 
     <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>-->
     <!--<script src="js/scripts.js"></script>-->
-    <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js"
+        crossorigin="anonymous"></script>
     <script src="../js/datatables-simple-demo.js"></script>
 </body>
 

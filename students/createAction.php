@@ -9,17 +9,17 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["btn_save"])) {
 
     // Get form inputs
     $student_name = $_POST['student_name'] ?? '';
-    $gender       = $_POST['gender'] ?? '';
-    $phone        = $_POST['phone'] ?? '';
-    $address      = $_POST['address'] ?? '';
-    $course       = $_POST['course'] ?? '';
-    $start_date   = $_POST['start_date'] ?? '';
-    $end_date     = $_POST['end_date'] ?? '';
-    $total        = $_POST['total'] ?? 0;
-    $paid         = $_POST['paid'] ?? 0;
-    $indebted     = $_POST['indebted'] ?? 0;
-    $discount     = $_POST['discount'] ?? 0;
-    $remark       = $_POST['remark'] ?? '';
+    $gender = $_POST['gender'] ?? '';
+    $phone = $_POST['phone'] ?? '';
+    $address = $_POST['address'] ?? '';
+    $course = $_POST['course'] ?? '';
+    $start_date = $_POST['start_date'] ?? '';
+    $end_date = $_POST['end_date'] ?? '';
+    $total = $_POST['total'] ?? 0;
+    $paid = $_POST['paid'] ?? 0;
+    $indebted = $_POST['indebted'] ?? 0;
+    $discount = $_POST['discount'] ?? 0;
+    $remark = $_POST['remark'] ?? '';
     echo $student_name;
     // ==========================
     // UPLOAD photo
@@ -38,7 +38,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["btn_save"])) {
         $upload_dir = "uploads/";
         $path = $upload_dir . $newName;
 
-        if (!is_dir($upload_dir)) mkdir($upload_dir, 0777, true);
+        if (!is_dir($upload_dir))
+            mkdir($upload_dir, 0777, true);
         move_uploaded_file($_FILES['photo']['tmp_name'], $path);
 
         $photo = $path;
@@ -61,7 +62,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["btn_save"])) {
         $upload_dir = "uploads/";
         $path2 = $upload_dir . $newName;
 
-        if (!is_dir($upload_dir)) mkdir($upload_dir, 0777, true);
+        if (!is_dir($upload_dir))
+            mkdir($upload_dir, 0777, true);
         move_uploaded_file($_FILES['photo_card_student']['tmp_name'], $path2);
 
         $photo_card_student = $path2;

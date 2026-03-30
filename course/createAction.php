@@ -34,7 +34,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST["btn_save"])) {
         }
 
         // Create unique filename and move the file
-        $new_filename = uniqid("IMG_", true) .  '.' . $ext;
+        $new_filename = uniqid("IMG_", true) . '.' . $ext;
         $upload_dir = 'uploads/';
         $path = $upload_dir . $new_filename;
         // Make sure the upload directory exists

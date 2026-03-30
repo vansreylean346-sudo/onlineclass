@@ -19,7 +19,7 @@
 <body>
     <nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
         <!-- Navbar Brand-->
-        <a class="navbar-brand ps-3" href="index.html">Start Bootstrap</a>
+        <a class="navbar-brand ps-3" href="index.html">Add New Students</a>
         <!-- Sidebar Toggle-->
         <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i
                 class="fas fa-bars"></i></button>
@@ -38,7 +38,7 @@
                 <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown"
                     aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
                 <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                    
+
                     <li>
                         <hr class="dropdown-divider" />
                     </li>
@@ -53,34 +53,34 @@
                 style="background-color: #1a1d20 !important;">
                 <div class="sb-sidenav-menu">
                     <div class="nav px-3">
-                        
+
 
                         <a class="nav-link py-3 rounded-3 mb-1 transition-all active-link" href="../index.php">
                             <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
                             <span class="fw-medium">Dashboard</span>
                         </a>
 
-                        
+
 
                         <a class="nav-link collapsed py-3 rounded-3 mb-1 transition-all" href="#"
                             data-bs-toggle="collapse" data-bs-target="#collapseLayouts" aria-expanded="false"
                             aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-table"></i></div>
                             <span class="fw-medium">Tables</span>
-                            
+
                         </a>
 
-                        
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="./students/student.php">
-                                    <i class="fas fa-user-graduate me-2 small"></i> Students
-                                </a>
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../teacher/teacher.php">
-                                    <i class="fas fa-chalkboard-teacher me-2 small"></i> Teacher
-                                </a>
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../course/course.php">
-                                    <i class="fas fa-book me-2 small"></i> Course
-                                </a>
-                            
+
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="./students/student.php">
+                            <i class="fas fa-user-graduate me-2 small"></i> Students
+                        </a>
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../teacher/teacher.php">
+                            <i class="fas fa-chalkboard-teacher me-2 small"></i> Teacher
+                        </a>
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../course/course.php">
+                            <i class="fas fa-book me-2 small"></i> Course
+                        </a>
+
                     </div>
                 </div>
 
@@ -114,7 +114,8 @@
                     </div>
                     <div class="container mt-5 mb-5">
                         <div class="card shadow border-0">
-                            <div class="card-header bg-primary text-white py-3 d-flex align-items-center justify-content-between">
+                            <div
+                                class="card-header bg-primary text-white py-3 d-flex align-items-center justify-content-between">
                                 <h4 class="mb-0 fw-bold"><i class="fas fa-user-plus me-2"></i> Student Registration</h4>
                                 <span class="badge bg-white text-primary rounded-pill px-3">New Entry</span>
                             </div>
@@ -124,14 +125,20 @@
 
                                     <div class="row g-4 mb-4">
                                         <div class="col-md-6">
-                                            <label for="student_name" class="form-label text-uppercase small fw-black text-muted">Full Name</label>
+                                            <label for="student_name"
+                                                class="form-label text-uppercase small fw-black text-muted">Full
+                                                Name</label>
                                             <div class="input-group">
-                                                <span class="input-group-text bg-white"><i class="fas fa-user text-primary"></i></span>
-                                                <input type="text" name="student_name" class="form-control border-start-0" id="student_name" placeholder="e.g. John Doe" required>
+                                                <span class="input-group-text bg-white"><i
+                                                        class="fas fa-user text-primary"></i></span>
+                                                <input type="text" name="student_name"
+                                                    class="form-control border-start-0" id="student_name"
+                                                    placeholder="e.g. John Doe" required>
                                             </div>
                                         </div>
                                         <div class="col-md-3">
-                                            <label for="gender" class="form-label text-uppercase small fw-black text-muted">Gender</label>
+                                            <label for="gender"
+                                                class="form-label text-uppercase small fw-black text-muted">Gender</label>
                                             <select class="form-select border-primary-subtle" name="gender" id="gender">
                                                 <option value="choosegender" selected disabled>Select...</option>
                                                 <option value="male">Male</option>
@@ -139,10 +146,14 @@
                                             </select>
                                         </div>
                                         <div class="col-md-3">
-                                            <label for="phone" class="form-label text-uppercase small fw-black text-muted">Phone Number</label>
+                                            <label for="phone"
+                                                class="form-label text-uppercase small fw-black text-muted">Phone
+                                                Number</label>
                                             <div class="input-group">
-                                                <span class="input-group-text bg-white"><i class="fas fa-phone-alt text-primary"></i></span>
-                                                <input type="text" name="phone" class="form-control border-start-0" id="phone" placeholder="000-000-000">
+                                                <span class="input-group-text bg-white"><i
+                                                        class="fas fa-phone-alt text-primary"></i></span>
+                                                <input type="text" name="phone" class="form-control border-start-0"
+                                                    id="phone" placeholder="000-000-000">
                                             </div>
                                         </div>
                                     </div>
@@ -162,75 +173,109 @@
 
                                     <div class="row g-4 mb-4">
                                         <div class="col-md-4">
-                                            <label for="course" class="form-label text-uppercase small fw-black text-muted">Course Selection</label>
-                                            <select name="course" class="form-select border-primary-subtle" id="course" required>
+                                            <label for="course"
+                                                class="form-label text-uppercase small fw-black text-muted">Course
+                                                Selection</label>
+                                            <select name="course" class="form-select border-primary-subtle" id="course"
+                                                required>
                                                 <option value="" disabled selected>Select course...</option>
                                                 <?php
                                                 // Assuming your $courses fetch logic stays here
                                                 foreach ($courses as $course):
-                                                ?>
-                                                    <option value="<?= htmlspecialchars($course['id']); ?>"><?= htmlspecialchars($course['course_name']); ?></option>
+                                                    ?>
+                                                    <option value="<?= htmlspecialchars($course['id']); ?>">
+                                                        <?= htmlspecialchars($course['course_name']); ?></option>
                                                 <?php endforeach; ?>
                                             </select>
                                         </div>
                                         <div class="col-md-4">
-                                            <label for="start_date" class="form-label text-uppercase small fw-black text-muted">Start Date</label>
-                                            <input type="date" name="start_date" class="form-control border-primary-subtle">
+                                            <label for="start_date"
+                                                class="form-label text-uppercase small fw-black text-muted">Start
+                                                Date</label>
+                                            <input type="date" name="start_date"
+                                                class="form-control border-primary-subtle">
                                         </div>
                                         <div class="col-md-4">
-                                            <label for="end_date" class="form-label text-uppercase small fw-black text-muted">End Date</label>
-                                            <input type="date" name="end_date" class="form-control border-primary-subtle">
+                                            <label for="end_date"
+                                                class="form-label text-uppercase small fw-black text-muted">End
+                                                Date</label>
+                                            <input type="date" name="end_date"
+                                                class="form-control border-primary-subtle">
                                         </div>
                                     </div>
 
                                     <div class="p-3 rounded-4 bg-white border mb-4 shadow-sm">
                                         <div class="row g-3 align-items-end">
                                             <div class="col-md-3">
-                                                <label for="total" class="form-label text-uppercase small fw-bold">Total ($)</label>
-                                                <input type="number" step="any" name="total" id="total" class="form-control form-control-lg bg-light" placeholder="Input total">
+                                                <label for="total" class="form-label text-uppercase small fw-bold">Total
+                                                    ($)</label>
+                                                <input type="number" step="any" name="total" id="total"
+                                                    class="form-control form-control-lg bg-light"
+                                                    placeholder="Input total">
                                             </div>
                                             <div class="col-md-3">
-                                                <label for="discount" class="form-label text-uppercase small fw-bold">Discount (%)</label>
-                                                <input type="number" step="any" name="discount" id="discount" class="form-control form-control-lg bg-light" placeholder="Input discount">
+                                                <label for="discount"
+                                                    class="form-label text-uppercase small fw-bold">Discount (%)</label>
+                                                <input type="number" step="any" name="discount" id="discount"
+                                                    class="form-control form-control-lg bg-light"
+                                                    placeholder="Input discount">
                                             </div>
                                             <div class="col-md-3">
-                                                <label for="paid" class="form-label text-uppercase small fw-bold">Paid ($)</label>
-                                                <input type="number" step="any" name="paid" id="paid" class="form-control form-control-lg border-success" placeholder="Input paid">
+                                                <label for="paid" class="form-label text-uppercase small fw-bold">Paid
+                                                    ($)</label>
+                                                <input type="number" step="any" name="paid" id="paid"
+                                                    class="form-control form-control-lg border-success"
+                                                    placeholder="Input paid">
                                             </div>
                                             <div class="col-md-3">
-                                                <label for="indebted" class="form-label text-uppercase small fw-bold text-danger">Indebted ($)</label>
-                                                <input type="number" step="any" name="indebted" id="indebted" class="form-control form-control-lg border-danger text-danger fw-bold" placeholder="Input indebted">
+                                                <label for="indebted"
+                                                    class="form-label text-uppercase small fw-bold text-danger">Indebted
+                                                    ($)</label>
+                                                <input type="number" step="any" name="indebted" id="indebted"
+                                                    class="form-control form-control-lg border-danger text-danger fw-bold"
+                                                    placeholder="Input indebted">
                                             </div>
                                         </div>
                                     </div>
 
                                     <div class="row g-4 mb-4">
                                         <div class="col-md-6">
-                                            <label for="address" class="form-label text-uppercase small fw-black text-muted">Full Address</label>
-                                            <textarea class="form-control" name="address" id="address" rows="2" placeholder="Street name, City..."></textarea>
+                                            <label for="address"
+                                                class="form-label text-uppercase small fw-black text-muted">Full
+                                                Address</label>
+                                            <textarea class="form-control" name="address" id="address" rows="2"
+                                                placeholder="Street name, City..."></textarea>
                                         </div>
                                         <div class="col-md-6">
-                                            <label for="remark" class="form-label text-uppercase small fw-black text-muted">Special Remarks</label>
-                                            <textarea class="form-control" name="remark" id="remark" rows="2" placeholder="Any additional notes..."></textarea>
+                                            <label for="remark"
+                                                class="form-label text-uppercase small fw-black text-muted">Special
+                                                Remarks</label>
+                                            <textarea class="form-control" name="remark" id="remark" rows="2"
+                                                placeholder="Any additional notes..."></textarea>
                                         </div>
                                     </div>
 
                                     <div class="row g-4 mb-5">
                                         <div class="col-md-6">
                                             <div class="p-3 border rounded-3 bg-white text-center">
-                                                <label class="form-label fw-bold d-block mb-3">Student Card Image</label>
-                                                <input type="file" name="photo_card_student" id="photo_card_student" class="form-control mb-2" onchange="previewImage2(event)">
+                                                <label class="form-label fw-bold d-block mb-3">Student Card
+                                                    Image</label>
+                                                <input type="file" name="photo_card_student" id="photo_card_student"
+                                                    class="form-control mb-2" onchange="previewImage2(event)">
                                                 <div class="d-flex justify-content-center">
-                                                    <img id="imagePreview2" class="img-thumbnail shadow-sm" style="display:none; max-height: 120px; border-radius: 8px;" />
+                                                    <img id="imagePreview2" class="img-thumbnail shadow-sm"
+                                                        style="display:none; max-height: 120px; border-radius: 8px;" />
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="col-md-6">
                                             <div class="p-3 border rounded-3 bg-white text-center">
                                                 <label class="form-label fw-bold d-block mb-3">Profile Photo</label>
-                                                <input type="file" name="photo" id="photo" class="form-control mb-2" onchange="previewImage1(event)">
+                                                <input type="file" name="photo" id="photo" class="form-control mb-2"
+                                                    onchange="previewImage1(event)">
                                                 <div class="d-flex justify-content-center">
-                                                    <img id="imagePreview1" class="img-thumbnail shadow-sm" style="display:none; max-height: 120px; border-radius: 8px;" />
+                                                    <img id="imagePreview1" class="img-thumbnail shadow-sm"
+                                                        style="display:none; max-height: 120px; border-radius: 8px;" />
                                                 </div>
                                             </div>
                                         </div>
@@ -239,10 +284,12 @@
                                     <hr class="my-4 opacity-25">
 
                                     <div class="d-flex justify-content-between align-items-center">
-                                        <button type="reset" class="btn btn-link text-decoration-none text-muted">Clear all fields</button>
+                                        <button type="reset" class="btn btn-link text-decoration-none text-muted">Clear
+                                            all fields</button>
                                         <div class="d-flex gap-2">
                                             <a href="./student.php" class="btn btn-outline-secondary px-4">Cancel</a>
-                                            <button name="btn_save" type="submit" class="btn btn-primary px-5 fw-bold shadow-sm rounded-pill">
+                                            <button name="btn_save" type="submit"
+                                                class="btn btn-primary px-5 fw-bold shadow-sm rounded-pill">
                                                 <i class="fas fa-check-circle me-1"></i> Register Student
                                             </button>
                                         </div>
@@ -270,7 +317,7 @@
         // Function to preview the image
         function previewImage1(event) {
             var reader = new FileReader();
-            reader.onload = function() {
+            reader.onload = function () {
                 var image = document.getElementById('imagePreview1');
                 image.style.display = 'block'; // Show image when loaded
                 image.src = reader.result; // Set image source to the file's content
@@ -281,7 +328,7 @@
 
         function previewImage2(event) {
             var reader = new FileReader();
-            reader.onload = function() {
+            reader.onload = function () {
                 var image = document.getElementById('imagePreview2');
                 image.style.display = 'block'; // Show image when loaded
                 image.src = reader.result; // Set image source to the file's content
@@ -296,7 +343,7 @@
         // Function to preview the image
         function previewImage2(event) {
             var reader = new FileReader();
-            reader.onload = function() {
+            reader.onload = function () {
                 var image = document.getElementById('imagePreview2');
                 image.style.display = 'block'; // Show image when loaded
                 image.src = reader.result; // Set image source to the file's content

@@ -3,17 +3,17 @@ include "../init/db.init.php";
 
 if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['btn_update'])) {
 
-  $id          = $_POST['teacher_id'] ?? '';
+  $id = $_POST['teacher_id'] ?? '';
   $teacher_name = $_POST['teacher_name'] ?? '';
-  $gender       = $_POST['gender'] ?? '';
-  $phone        = $_POST['phone'] ?? '';
-  $address      = $_POST['address'] ?? '';
+  $gender = $_POST['gender'] ?? '';
+  $phone = $_POST['phone'] ?? '';
+  $address = $_POST['address'] ?? '';
 
   // IMPORTANT — Must match select name="course_id" in your form
-  $course_id    = $_POST['course_id'] ?? '';
+  $course_id = $_POST['course_id'] ?? '';
 
-  $start_date   = $_POST['start_date'] ?? '';
-  $end_date     = $_POST['end_date'] ?? '';
+  $start_date = $_POST['start_date'] ?? '';
+  $end_date = $_POST['end_date'] ?? '';
 
   // Fetch current photo
   $stmt = $db->prepare("SELECT photo FROM tbl_teachers WHERE teacher_id = ?");

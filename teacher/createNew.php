@@ -21,20 +21,24 @@
         <!-- Navbar Brand-->
         <a class="navbar-brand ps-3" href="index.html">Teacher Dashboard</a>
         <!-- Sidebar Toggle-->
-        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i class="fas fa-bars"></i></button>
+        <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" id="sidebarToggle" href="#!"><i
+                class="fas fa-bars"></i></button>
         <!-- Navbar Search-->
         <form class="d-none d-md-inline-block form-inline ms-auto me-0 me-md-3 my-2 my-md-0">
             <div class="input-group">
-                <input class="form-control" type="text" placeholder="Search for..." aria-label="Search for..." aria-describedby="btnNavbarSearch" />
-                <button class="btn btn-primary" id="btnNavbarSearch" type="button"><i class="fas fa-search"></i></button>
+                <input class="form-control" type="text" placeholder="Search for..." aria-label="Search for..."
+                    aria-describedby="btnNavbarSearch" />
+                <button class="btn btn-primary" id="btnNavbarSearch" type="button"><i
+                        class="fas fa-search"></i></button>
             </div>
         </form>
         <!-- Navbar-->
         <ul class="navbar-nav ms-auto ms-md-0 me-3 me-lg-4">
             <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
+                <a class="nav-link dropdown-toggle" id="navbarDropdown" href="#" role="button" data-bs-toggle="dropdown"
+                    aria-expanded="false"><i class="fas fa-user fa-fw"></i></a>
                 <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
-                   
+
                     <li>
                         <hr class="dropdown-divider" />
                     </li>
@@ -45,41 +49,42 @@
     </nav>
     <div id="layoutSidenav">
         <div id="layoutSidenav_nav">
-            <nav class="sb-sidenav accordion sb-sidenav-dark bg-dark shadow-lg" id="sidenavAccordion" style="background-color: #1a1d20 !important;">
+            <nav class="sb-sidenav accordion sb-sidenav-dark bg-dark shadow-lg" id="sidenavAccordion"
+                style="background-color: #1a1d20 !important;">
                 <div class="sb-sidenav-menu">
                     <div class="nav px-3">
-                        
+
 
                         <a class="nav-link py-3 rounded-3 mb-1 transition-all active-link" href="../index.php">
                             <div class="sb-nav-link-icon"><i class="fas fa-tachometer-alt"></i></div>
                             <span class="fw-medium">Dashboard</span>
                         </a>
 
-                        
+
 
                         <a class="nav-link collapsed py-3 rounded-3 mb-1 transition-all" href="#"
-                            data-bs-toggle="collapse" data-bs-target="#collapseLayouts"
-                            aria-expanded="false" aria-controls="collapseLayouts">
+                            data-bs-toggle="collapse" data-bs-target="#collapseLayouts" aria-expanded="false"
+                            aria-controls="collapseLayouts">
                             <div class="sb-nav-link-icon"><i class="fas fa-table"></i></div>
                             <span class="fw-medium">Tables</span>
-                            
+
                         </a>
 
-                        
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../students/student.php">
-                                    <i class="fas fa-user-graduate me-2 small"></i> Students
-                                </a>
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="./teacher/teacher.php">
-                                    <i class="fas fa-chalkboard-teacher me-2 small"></i> Teacher
-                                </a>
-                                <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../course/course.php">
-                                    <i class="fas fa-book me-2 small"></i> Course
-                                </a>
-                            
+
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../students/student.php">
+                            <i class="fas fa-user-graduate me-2 small"></i> Students
+                        </a>
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="./teacher/teacher.php">
+                            <i class="fas fa-chalkboard-teacher me-2 small"></i> Teacher
+                        </a>
+                        <a class="nav-link py-2 mb-1 rounded-2 text-muted-hover" href="../course/course.php">
+                            <i class="fas fa-book me-2 small"></i> Course
+                        </a>
+
                     </div>
                 </div>
 
-                
+
             </nav>
         </div>
         <div id="layoutSidenav_content">
@@ -93,7 +98,8 @@
                                 </h1>
                                 <nav aria-label="breadcrumb">
                                     <ol class="breadcrumb mb-0 ps-3">
-                                        <li class="breadcrumb-item"><a href="./teacher.php" class="text-decoration-none text-muted">Teachers</a></li>
+                                        <li class="breadcrumb-item"><a href="./teacher.php"
+                                                class="text-decoration-none text-muted">Teachers</a></li>
                                         <li class="breadcrumb-item active" aria-current="page">Update Profile</li>
                                     </ol>
                                 </nav>
@@ -114,11 +120,14 @@
                                     <h4 class="mb-0">Teacher Registration</h4>
                                 </div>
                                 <div class="card-body">
-                                    <form method="POST" action="./createAction.php" class="p-2" enctype="multipart/form-data">
+                                    <form method="POST" action="./createAction.php" class="p-2"
+                                        enctype="multipart/form-data">
                                         <div class="row g-3">
                                             <div class="col-md-6">
-                                                <label for="teacher_name" class="form-label fw-bold">Teacher Name</label>
-                                                <input type="text" name="teacher_name" class="form-control" id="teacher_name" placeholder="Enter full name" required>
+                                                <label for="teacher_name" class="form-label fw-bold">Teacher
+                                                    Name</label>
+                                                <input type="text" name="teacher_name" class="form-control"
+                                                    id="teacher_name" placeholder="Enter full name" required>
                                             </div>
 
                                             <div class="col-md-6">
@@ -133,11 +142,13 @@
 
                                             <div class="col-md-6">
                                                 <label for="phone" class="form-label fw-bold">Phone Number</label>
-                                                <input type="tel" name="phone" class="form-control" id="phone" placeholder="e.g. 012345678">
+                                                <input type="tel" name="phone" class="form-control" id="phone"
+                                                    placeholder="e.g. 012345678">
                                             </div>
 
                                             <div class="col-md-6">
-                                                <label for="course_id" class="form-label fw-bold">Assigned Course</label>
+                                                <label for="course_id" class="form-label fw-bold">Assigned
+                                                    Course</label>
                                                 <select name="course_id" class="form-select" id="course_id" required>
                                                     <option value="" disabled selected>Select course</option>
                                                     <?php
@@ -146,15 +157,17 @@
                                                     $result = $db->query($sql);
                                                     if ($result && $result->num_rows > 0):
                                                         while ($course = $result->fetch_assoc()): ?>
-                                                            <option value="<?= $course['id']; ?>"><?= htmlspecialchars($course['course_name']); ?></option>
-                                                    <?php endwhile;
+                                                            <option value="<?= $course['id']; ?>">
+                                                                <?= htmlspecialchars($course['course_name']); ?></option>
+                                                        <?php endwhile;
                                                     endif; ?>
                                                 </select>
                                             </div>
 
                                             <div class="col-md-6">
                                                 <label for="start_date" class="form-label fw-bold">Start Date</label>
-                                                <input type="date" name="start_date" id="start_date" class="form-control">
+                                                <input type="date" name="start_date" id="start_date"
+                                                    class="form-control">
                                             </div>
                                             <div class="col-md-6">
                                                 <label for="end_date" class="form-label fw-bold">End Date</label>
@@ -163,14 +176,17 @@
 
                                             <div class="col-md-12">
                                                 <label for="address" class="form-label fw-bold">Address</label>
-                                                <textarea class="form-control" name="address" id="address" rows="3" placeholder="Enter full address..."></textarea>
+                                                <textarea class="form-control" name="address" id="address" rows="3"
+                                                    placeholder="Enter full address..."></textarea>
                                             </div>
 
                                             <div class="col-md-12">
                                                 <label for="photo" class="form-label fw-bold">Profile Photo</label>
-                                                <input type="file" accept="image/*" name="photo" class="form-control" id="photo" onchange="previewImage(event)">
+                                                <input type="file" accept="image/*" name="photo" class="form-control"
+                                                    id="photo" onchange="previewImage(event)">
                                                 <div class="mt-3">
-                                                    <img id="imagePreview" class="img-thumbnail" style="display:none; max-width: 150px; height: auto;" />
+                                                    <img id="imagePreview" class="img-thumbnail"
+                                                        style="display:none; max-width: 150px; height: auto;" />
                                                 </div>
                                             </div>
 
@@ -178,7 +194,8 @@
                                                 <button name="btn_save" type="submit" class="btn btn-primary px-4">
                                                     <i class="bi bi-save"></i> Create Teacher Record
                                                 </button>
-                                                <button type="reset" class="btn btn-outline-secondary px-4">Reset</button>
+                                                <button type="reset"
+                                                    class="btn btn-outline-secondary px-4">Reset</button>
                                             </div>
                                         </div>
                                     </form>
@@ -193,12 +210,14 @@
 
         </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
     <script src="../js/scripts.js"></script>
 
     <!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>-->
     <!--<script src="js/scripts.js"></script>-->
-    <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/simple-datatables@7.1.2/dist/umd/simple-datatables.min.js"
+        crossorigin="anonymous"></script>
     <script src="../js/datatables-simple-demo.js"></script>
 
 
@@ -207,7 +226,7 @@
         // Function to preview the image
         function previewImage(event) {
             var reader = new FileReader();
-            reader.onload = function() {
+            reader.onload = function () {
                 var image = document.getElementById('imagePreview');
                 image.style.display = 'block'; // Show image when loaded
                 image.src = reader.result; // Set image source to the file's content
